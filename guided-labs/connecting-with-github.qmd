@@ -1,6 +1,6 @@
 ---
 title: "Working with GitHub"
-author: "Your Name"
+author: "Harika"
 date: 2026-08-31
 projects: "guided-learning"
 keywords:
@@ -18,7 +18,7 @@ move on -- I would like you to ***think*** about what these commands are doing a
 
 
 ## For your success in the lab
-Each lab is inteded to be a reference point for you on various bioinformatic tasks.
+Each lab is intended to be a reference point for you on various bioinformatic tasks.
 To make the most of these labs, please treat them like a **personal resource**, so
 adjust any specific commands accordingly.
 
@@ -67,7 +67,7 @@ and setup your lab notebook webpage!
 
 1. Download your empty lab reposity from GitHub (only need to do this the first day)
    ```bash
-   CODE GOES HERE
+   git clone https://github.com/hmandava/Biol404L.git
    ```
 2. Download the files from BlackBoard and put them into the empty repository on your computer
 
@@ -77,7 +77,8 @@ and setup your lab notebook webpage!
 
 5. Check if you have **local** updates that are not found in the **remote** repository
    ```bash
-   CODE GOES HERE
+   git fetch
+   git status
    ```
 
 6. So many updates... Well GitHub has three big stages: adding changes, committing those changes
@@ -85,17 +86,17 @@ and setup your lab notebook webpage!
 
 7. Adding your changes to "stage" them to upload
    ```bash
-   CODE GOES HERE
+   git add .
    ```
 
 8. Committing those changes before pushing them!
    ```bash
-   CODE GOES HERE
+   git commit -m "updates"
    ```
 
 9. Pushing those changes
    ```bash
-   CODE GOES HERE
+   git push
    ```
 
    Please do **not** store your git-token here! This will be publicly available.

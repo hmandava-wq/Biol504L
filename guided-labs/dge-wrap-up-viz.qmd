@@ -1,6 +1,6 @@
 ---
 title: "DGE Vizualizations and Follow-up"
-author: "YOUR-NAME"
+author: "Harika"
 date: 2026-10-19
 projects: "guided-learning"
 keywords:

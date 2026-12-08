@@ -1,6 +1,6 @@
 ---
 title: "Accessing W&M's HPC"
-author: "Your Name"
+author: "Harika"
 date: 2026-08-31
 projects: "guided-learning"
 keywords:
@@ -106,7 +106,7 @@ For both PCs and Macs, I recommend using the terminal to access SciClone.
    ::: {.callout-note title="SSH into Bora"}
    In the code below, replace `wm-username` with your W&M username!
    ```bash
-   ssh wm-username@bora.sciclone.wm.edu
+   ssh hmandava@bora.sciclone.wm.edu
    ```
    :::
 
@@ -390,20 +390,21 @@ Below, the steps are numbered with emtpy code blocks below them. Copy-paste your
 
 1. Use `ssh` to log onto `bora`
    ```bash
-   CODE GOES HERE
+   ssh hmandava@bora.sciclone.wm.edu
    ```
 
 2. Move into your Biol404L directory
    ```bash
-   CODE GOES HERE
+   cd Biol404L
    ```
 
 3. Make two new directories, `raw_read_prep` and `transcript_quantification`, in your Biol404L directory
    ```bash
-   CODE GOES HERE
+   mkdir raw_read_prep
+   mkdir transcript_quantification
    ```
 
 4. Activate your conda `sra_prep` container (make sure to load miniforge3 first)
    ```bash
-   CODE GOES HERE
+   conda activate sra_prep
    ```
